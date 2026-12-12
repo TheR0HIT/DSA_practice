@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/TheR0HIT/DSA_practice/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/TheR0HIT/DSA_practice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/TheR0HIT/DSA_practice/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/TheR0HIT/DSA_practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/TheR0HIT/DSA_practice/tree/master/0075-sort-colors) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/TheR0HIT/DSA_practice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/TheR0HIT/DSA_practice/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/TheR0HIT/DSA_practice/tree/master/0075-sort-colors) |
 | [0344-reverse-string](https://github.com/TheR0HIT/DSA_practice/tree/master/0344-reverse-string) |
@@ -64,4 +66,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/TheR0HIT/DSA_practice/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/TheR0HIT/DSA_practice/tree/master/0930-binary-subarrays-with-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/TheR0HIT/DSA_practice/tree/master/1480-running-sum-of-1d-array) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/TheR0HIT/DSA_practice/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
