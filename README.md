@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/TheR0HIT/DSA_practice/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/TheR0HIT/DSA_practice/tree/master/0643-maximum-average-subarray-i) |
 | [0930-binary-subarrays-with-sum](https://github.com/TheR0HIT/DSA_practice/tree/master/0930-binary-subarrays-with-sum) |
+| [0977-squares-of-a-sorted-array](https://github.com/TheR0HIT/DSA_practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/TheR0HIT/DSA_practice/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
 |  |
@@ -19,12 +20,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/TheR0HIT/DSA_practice/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/TheR0HIT/DSA_practice/tree/master/0075-sort-colors) |
 | [0344-reverse-string](https://github.com/TheR0HIT/DSA_practice/tree/master/0344-reverse-string) |
+| [0977-squares-of-a-sorted-array](https://github.com/TheR0HIT/DSA_practice/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/TheR0HIT/DSA_practice/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/TheR0HIT/DSA_practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/TheR0HIT/DSA_practice/tree/master/0075-sort-colors) |
+| [0977-squares-of-a-sorted-array](https://github.com/TheR0HIT/DSA_practice/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
 | ------- |
