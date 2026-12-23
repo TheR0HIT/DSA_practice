@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/TheR0HIT/DSA_practice/tree/master/0930-binary-subarrays-with-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/TheR0HIT/DSA_practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/TheR0HIT/DSA_practice/tree/master/1480-running-sum-of-1d-array) |
+| [1929-concatenation-of-array](https://github.com/TheR0HIT/DSA_practice/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -107,4 +108,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/TheR0HIT/DSA_practice/tree/master/0496-next-greater-element-i) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/TheR0HIT/DSA_practice/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
